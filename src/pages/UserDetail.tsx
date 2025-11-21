@@ -197,6 +197,7 @@ export const UserDetail = () => {
             type="button"
             className="ghost-button"
             onClick={() => navigate("/")}
+            style={{ marginBottom: "10px" }}
           >
             <ArrowLeft size={16} aria-hidden="true" />
             Back to users

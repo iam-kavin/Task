@@ -196,7 +196,6 @@
 }
 .state-card-loading {
   border-radius: 1rem;
-  padding: 2rem;
   text-align: center;
   display: flex;
   position: absolute;
